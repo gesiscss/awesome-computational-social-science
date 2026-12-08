@@ -151,6 +151,7 @@ chronologically.
 
 #### Master programs
 
+- [Master in Quantitative Sociology and Computational Social Science](https://www.ip-paris.fr/en/education/graduate-programs/masters-science/sociology-program), Institut Polytechnique de Paris, FRA
 - [Master Computational Social System](https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/computational-social-systems),
   TU Graz, AUT
 - [Master of Science program in Social Data Science](https://networkdatascience.ceu.edu/msc-social-data-science), Central European University, AUT
