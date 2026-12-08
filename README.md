@@ -151,7 +151,6 @@ chronologically.
 
 #### Master programs
 
-- [Master in Quantitative Sociology and Computational Social Science](https://www.ip-paris.fr/en/education/graduate-programs/masters-science/sociology-program), Institut Polytechnique de Paris, FRA
 - [Master Computational Social System](https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/computational-social-systems),
   TU Graz, AUT
 - [Master of Science program in Social Data Science](https://networkdatascience.ceu.edu/msc-social-data-science), Central European University, AUT
@@ -168,6 +167,7 @@ University of Konstanz, DEU
 - [Master in Computational Social Science](https://www.uc3m.es/master/computational-social-science), Universidad Carlos III de Madrid, ESP
 - [Master of Contemporary Societies](https://www.helsinki.fi/en/degree-programmes/contemporary-societies-masters-programme), track on social data science, University of Helsinki, FIN
 - [MSc&T “Data and Economics for Public Policy”](https://programmes.polytechnique.edu/en/master-all-msct-programs/data-and-economics-for-public-policy), Institut Polytechnique de Paris, FRA
+- [Master in Quantitative Sociology and Computational Social Science](https://www.ip-paris.fr/en/education/graduate-programs/masters-science/sociology-program), Institut Polytechnique de Paris, FRA
 - [Master in Data Science for Social Sciences](https://www.tse-fr.eu/master-data-science-social-sciences), Toulouse School of Economics, FRA
 - [MSc Applied Social Data Science](https://www.lse.ac.uk/Methodology/Study/MSc-Applied-Social-Data-Science), London School of Economics and Political Science, GBR
 - [MSc Data Analytics and Social Statistics (Online)](https://www.manchester.ac.uk/study/online-blended-learning/courses/data-analytics-and-social-statistics/), University of Manchester, GBR
