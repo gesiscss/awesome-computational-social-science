@@ -428,6 +428,7 @@ Koç University, TUR
 
 ### Python
 
+- [Mesa](https://github.com/projectmesa/mesa) - Agent-based modeling framework in Python.
 - [Awesome Python](https://github.com/vinta/awesome-python) (other lists: [1](https://github.com/kirang89/pycrumbs), [2](https://github.com/svaksha/pythonidae), [3](https://github.com/trekhleb/learn-python)) for general resources in Python
 
 
