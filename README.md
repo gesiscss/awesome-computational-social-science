@@ -429,6 +429,7 @@ Koç University, TUR
 ### Python
 
 - [Awesome Python](https://github.com/vinta/awesome-python) (other lists: [1](https://github.com/kirang89/pycrumbs), [2](https://github.com/svaksha/pythonidae), [3](https://github.com/trekhleb/learn-python)) for general resources in Python
+- [eye-verify-citations](https://github.com/lewis-hue/eye-verify-citations) - Zero-dependency Python CLI and library to verify DOIs in BibTeX and Markdown manuscripts against Crossref and OpenAlex, flagging retractions and author/year mismatches.
 
 
 ### Tutorials
