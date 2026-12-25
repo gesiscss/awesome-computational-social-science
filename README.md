@@ -449,6 +449,7 @@ Koç University, TUR
 - [Podcast about Computational Communication Science](https://anchor.fm/ccs-pod)
 - [RatSWD publication "Big data in social, behavioural, and economic sciences: Data access and research data management (Including an expert opinion on "Web scraping in independent academic research")"](https://www.konsortswd.de/en/latest/publication/big-data-in-social-behavioural-and-economic-sciences-data-access-and-research-data-management/)
 - [reddit community "CompSocial"](https://www.reddit.com/r/CompSocial/)
+- [TRPData Open Discourse Corpus (2013–2026)](https://trpdata.com/dataset) — Neutral longitudinal dataset of 10,266 historical Reddit posts (≥100 upvotes, 89 coded themes) with downloadable CSV, codebook, and CITATION.cff.
 
 
 ## Relevant Awesome Lists
